@@ -3,10 +3,13 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\{HasMany, BelongsTo, BelongsToMany};
 
 class Course extends Model
 {
+
+    use HasFactory;  // 
     protected $fillable = ['course_key','title','cover','content','robotics_kit_id'];
 
     // Pertenece a un RoboticsKit
